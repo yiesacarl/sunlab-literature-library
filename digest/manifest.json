@@ -1,8 +1,12 @@
 {
   "version": 1,
-  "latest": "2026-12-01",
+  "latest": "2026-12-02",
   "timezone": "Asia/Shanghai",
   "issues": [
+    {
+      "date": "2026-12-02",
+      "count": 15
+    },
     {
       "date": "2026-12-01",
       "count": 15
