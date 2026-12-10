@@ -1,0 +1,1178 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T07:09:50+08:00",
+  "timezone": "Asia/Shanghai",
+  "bootstrap": false,
+  "collectorVersion": 2,
+  "papers": [
+    {
+      "id": "arxiv:2612.14927",
+      "arxivId": "2612.14927",
+      "doi": "",
+      "title": "AI-Guided Discovery of Magnetism in a Trinuclear Fe2Ni Metal-Organic Framework",
+      "authors": "Thilini M. Dinamithra, Avinash Pathapati, Raman Mishra, J. N. Hohman, Menka Jain, Alexander V. Balatsky",
+      "journal": "arXiv",
+      "publicationDate": "2026-12-09",
+      "dateBasis": "arXiv initial submission (UTC)",
+      "sourceUrl": "https://arxiv.org/abs/2612.14927",
+      "evidenceUrl": "https://arxiv.org/abs/2612.14927",
+      "abstractComplete": true,
+      "readingBasis": "arXiv abstract",
+      "metadataSource": "arXiv API",
+      "status": "Preprint",
+      "aliases": [
+        "arxiv:2612.14927",
+        "title:aiguideddiscoveryofmagnetisminatrinuclearfe2nimetalorganicframework"
+      ],
+      "discoveredVia": [
+        "https://rss.arxiv.org/rss/cond-mat.mtrl-sci",
+        "https://export.arxiv.org/api/query?search_query=%28cat%3Aquant-ph+OR+cat%3Acond-mat.mtrl-sci+OR+cat%3Acond-mat.mes-hall+OR+cat%3Acond-mat.str-el%29+AND+submittedDate%3A%5B202612050000+TO+202612112359%5D&sortBy=submittedDate&sortOrder=descending&start=0&max_results=200"
+      ],
+      "announceType": "new",
+      "submissionTimestamp": "2026-12-09T13:01:46Z",
+      "categories": [
+        "cond-mat.mtrl-sci",
+        "cs.AI"
+      ],
+      "journalReference": "",
+      "firstSeenDate": "2026-12-11",
+      "topic": "spin",
+      "summary": "The authors use an AI-guided workflow to identify magnetism in a trinuclear Fe2Ni metal-organic framework. By connecting composition, structure, and magnetic response, the work offers a discovery-oriented route toward magnetic framework materials relevant to molecular-spin design.",
+      "whyRelevant": "Editorially selected for its framework-based molecular magnetism and computationally guided materials discovery.",
+      "relatedPapers": [
+        {
+          "id": "sunlab-record-44",
+          "reason": "Both examine magnetism emerging from metal-ligand frameworks."
+        }
+      ],
+      "earlierDiscovery": false
+    },
+    {
+      "id": "arxiv:2612.15430",
+      "arxivId": "2612.15430",
+      "doi": "",
+      "title": "Multiscale magnetometry reveals ferrimagnetism in single-crystalline flakes of a two-dimensional metal-organic framework",
+      "authors": "Haozhou Sun, Cunquan Li, Naizhou Wang, Lei Sun",
+      "journal": "arXiv",
+      "publicationDate": "2026-12-09",
+      "dateBasis": "arXiv initial submission (UTC)",
+      "sourceUrl": "https://arxiv.org/abs/2612.15430",
+      "evidenceUrl": "https://arxiv.org/abs/2612.15430",
+      "abstractComplete": true,
+      "readingBasis": "arXiv abstract",
+      "metadataSource": "arXiv API",
+      "status": "Preprint",
+      "aliases": [
+        "arxiv:2612.15430",
+        "title:multiscalemagnetometryrevealsferrimagnetisminsinglecrystallineflakesofatwodimensionalmetalorganicframework"
+      ],
+      "discoveredVia": [
+        "https://rss.arxiv.org/rss/cond-mat.mtrl-sci",
+        "https://export.arxiv.org/api/query?search_query=%28cat%3Aquant-ph+OR+cat%3Acond-mat.mtrl-sci+OR+cat%3Acond-mat.mes-hall+OR+cat%3Acond-mat.str-el%29+AND+submittedDate%3A%5B202612050000+TO+202612112359%5D&sortBy=submittedDate&sortOrder=descending&start=0&max_results=200"
+      ],
+      "announceType": "new",
+      "submissionTimestamp": "2026-12-09T18:30:19Z",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "journalReference": "",
+      "firstSeenDate": "2026-12-11",
+      "topic": "spin",
+      "summary": "This paper applies multiscale magnetometry to identify ferrimagnetism in single-crystalline flakes of a two-dimensional metal-organic framework. Its experimental focus on magnetic order in an exfoliated framework makes it useful context for spin functionality beyond isolated molecular units.",
+      "whyRelevant": "Editorially selected for experimentally resolved magnetic order in a low-dimensional metal-organic framework.",
+      "relatedPapers": [
+        {
+          "id": "sunlab-record-57",
+          "reason": "Both concern magnetic ordering in two-dimensional metal-organic frameworks."
+        }
+      ],
+      "earlierDiscovery": false
+    },
+    {
+      "id": "arxiv:2612.13908",
+      "arxivId": "2612.13908",
+      "doi": "",
+      "title": "Optical coherent population trapping in a silicon colour centre",
+      "authors": "Nicholas Brunelle, Simon A. Meynell, Camille Bowness, Oney Soykal, Melanie Gascoine, Michael Thewalt, Stephanie Simmons, Daniel Higginbottom",
+      "journal": "arXiv",
+      "publicationDate": "2026-12-08",
+      "dateBasis": "arXiv initial submission (UTC)",
+      "sourceUrl": "https://arxiv.org/abs/2612.13908",
+      "evidenceUrl": "https://arxiv.org/abs/2612.13908",
+      "abstractComplete": true,
+      "readingBasis": "arXiv abstract",
+      "metadataSource": "arXiv API",
+      "status": "Preprint",
+      "aliases": [
+        "arxiv:2612.13908",
+        "title:opticalcoherentpopulationtrappinginasiliconcolourcentre"
+      ],
+      "discoveredVia": [
+        "https://rss.arxiv.org/rss/quant-ph",
+        "https://export.arxiv.org/api/query?search_query=%28cat%3Aquant-ph+OR+cat%3Acond-mat.mtrl-sci+OR+cat%3Acond-mat.mes-hall+OR+cat%3Acond-mat.str-el%29+AND+submittedDate%3A%5B202612050000+TO+202612112359%5D&sortBy=submittedDate&sortOrder=descending&start=0&max_results=200"
+      ],
+      "announceType": "new",
+      "submissionTimestamp": "2026-12-08T19:36:07Z",
+      "categories": [
+        "quant-ph"
+      ],
+      "journalReference": "",
+      "firstSeenDate": "2026-12-11",
+      "topic": "control",
+      "summary": "The work demonstrates optical coherent population trapping in a silicon colour centre, using coherent optical driving to prepare and probe a narrow quantum-state manifold. It provides a concise experimental example of optical coherence control in a solid-state spin-related platform.",
+      "whyRelevant": "Editorially selected for a concrete coherent-control protocol in a solid-state defect system.",
+      "relatedPapers": [
+        {
+          "id": "shared-f41d149c6e67",
+          "reason": "Both develop optical control strategies for solid-state spin qubits."
+        }
+      ],
+      "earlierDiscovery": false
+    },
+    {
+      "id": "arxiv:2612.12259",
+      "arxivId": "2612.12259",
+      "doi": "",
+      "title": "Optimal RF Magnetometry at the Rabi Frequency via Synchronized Oscillations of Doubly-Dressed Solid-State Defect Spins",
+      "authors": "Santosh Ghimire, Seong-Joo Lee, Seung Hwan Do, A. P. Saiko, Ryhor Fedaruk, S. A. Markevich, Kiwoong Kim, Jeong Hyun Shim",
+      "journal": "arXiv",
+      "publicationDate": "2026-12-08",
+      "dateBasis": "arXiv initial submission (UTC)",
+      "sourceUrl": "https://arxiv.org/abs/2612.12259",
+      "evidenceUrl": "https://arxiv.org/abs/2612.12259",
+      "abstractComplete": true,
+      "readingBasis": "arXiv abstract",
+      "metadataSource": "arXiv API",
+      "status": "Preprint",
+      "aliases": [
+        "arxiv:2612.12259",
+        "title:optimalrfmagnetometryattherabifrequencyviasynchronizedoscillationsofdoublydressedsolidstatedefectspins"
+      ],
+      "discoveredVia": [
+        "https://export.arxiv.org/api/query?search_query=%28cat%3Aquant-ph+OR+cat%3Acond-mat.mtrl-sci+OR+cat%3Acond-mat.mes-hall+OR+cat%3Acond-mat.str-el%29+AND+submittedDate%3A%5B202612050000+TO+202612112359%5D&sortBy=submittedDate&sortOrder=descending&start=200&max_results=200"
+      ],
+      "announceType": "new",
+      "submissionTimestamp": "2026-12-08T00:47:31Z",
+      "categories": [
+        "quant-ph"
+      ],
+      "journalReference": "",
+      "firstSeenDate": "2026-12-10",
+      "topic": "control",
+      "summary": "This study develops RF magnetometry at the Rabi frequency through synchronized oscillations of doubly dressed solid-state defect spins. The protocol ties microwave dressing and timing control to a metrologically useful response, making control choices explicit in the measurement design.",
+      "whyRelevant": "Editorially selected because driven-spin control is central to the demonstrated sensing protocol.",
+      "relatedPapers": [
+        {
+          "id": "shared-67705dfd38d8",
+          "reason": "Both use dressed-state engineering in solid-state spin ensembles."
+        }
+      ],
+      "earlierDiscovery": false
+    },
+    {
+      "id": "arxiv:2612.10135",
+      "arxivId": "2612.10135",
+      "doi": "",
+      "title": "Quantifying microwave-heating-induced spin-control errors in boron-doped diamond devices",
+      "authors": "Masato Koga, Jinhyeok Chang, Eikichi Kimura, Eunsang Lee, Masahiro Ohkuma, Ryo Matsumoto, Yoshihiko Takano, Junghyun Lee, Keigo Arai",
+      "journal": "arXiv",
+      "publicationDate": "2026-12-07",
+      "dateBasis": "arXiv initial submission (UTC)",
+      "sourceUrl": "https://arxiv.org/abs/2612.10135",
+      "evidenceUrl": "https://arxiv.org/abs/2612.10135",
+      "abstractComplete": true,
+      "readingBasis": "arXiv abstract",
+      "metadataSource": "arXiv API",
+      "status": "Preprint",
+      "aliases": [
+        "arxiv:2612.10135",
+        "title:quantifyingmicrowaveheatinginducedspincontrolerrorsinborondopeddiamonddevices"
+      ],
+      "discoveredVia": [
+        "https://export.arxiv.org/api/query?search_query=%28cat%3Aquant-ph+OR+cat%3Acond-mat.mtrl-sci+OR+cat%3Acond-mat.mes-hall+OR+cat%3Acond-mat.str-el%29+AND+submittedDate%3A%5B202612050000+TO+202612112359%5D&sortBy=submittedDate&sortOrder=descending&start=400&max_results=200"
+      ],
+      "announceType": "cross",
+      "submissionTimestamp": "2026-12-07T00:14:29Z",
+      "categories": [
+        "physics.app-ph",
+        "physics.ins-det",
+        "quant-ph"
+      ],
+      "journalReference": "",
+      "firstSeenDate": "2026-12-09",
+      "topic": "control",
+      "summary": "The authors quantify spin-control errors caused by microwave heating in boron-doped diamond devices. By separating thermal drive effects from intended manipulation, the paper supplies practical error information for microwave-controlled spin experiments and device-level control calibration.",
+      "whyRelevant": "Editorially selected for experimentally relevant limitations on microwave spin control.",
+      "relatedPapers": [
+        {
+          "id": "shared-a5e1770c69c0",
+          "reason": "Both concern microwave-driven control of spin systems."
+        }
+      ],
+      "earlierDiscovery": false
+    },
+    {
+      "id": "arxiv:2612.14023",
+      "arxivId": "2612.14023",
+      "doi": "",
+      "title": "Orientation-Resolved Quantum Magnetometry with Spin Defects in Two-Dimensional Materials",
+      "authors": "Robert Kramer, Sathwik Bharadwaj",
+      "journal": "arXiv",
+      "publicationDate": "2026-12-08",
+      "dateBasis": "arXiv initial submission (UTC)",
+      "sourceUrl": "https://arxiv.org/abs/2612.14023",
+      "evidenceUrl": "https://arxiv.org/abs/2612.14023",
+      "abstractComplete": true,
+      "readingBasis": "arXiv abstract",
+      "metadataSource": "arXiv API",
+      "status": "Preprint",
+      "aliases": [
+        "arxiv:2612.14023",
+        "title:orientationresolvedquantummagnetometrywithspindefectsintwodimensionalmaterials"
+      ],
+      "discoveredVia": [
+        "https://rss.arxiv.org/rss/quant-ph",
+        "https://rss.arxiv.org/rss/cond-mat.mes-hall",
+        "https://export.arxiv.org/api/query?search_query=%28cat%3Aquant-ph+OR+cat%3Acond-mat.mtrl-sci+OR+cat%3Acond-mat.mes-hall+OR+cat%3Acond-mat.str-el%29+AND+submittedDate%3A%5B202612050000+TO+202612112359%5D&sortBy=submittedDate&sortOrder=descending&start=0&max_results=200"
+      ],
+      "announceType": "cross",
+      "submissionTimestamp": "2026-12-08T21:57:26Z",
+      "categories": [
+        "cond-mat.mes-hall",
+        "quant-ph"
+      ],
+      "journalReference": "",
+      "firstSeenDate": "2026-12-11",
+      "topic": "sense",
+      "summary": "This work presents orientation-resolved quantum magnetometry using spin defects in two-dimensional materials. Resolving directional magnetic information with defect-spin readout broadens the experimental vocabulary for nanoscale magnetic imaging and for engineered quantum-sensing geometries.",
+      "whyRelevant": "Editorially selected for direct relevance to spin-defect quantum magnetometry and directional sensing.",
+      "relatedPapers": [
+        {
+          "id": "shared-e5a9b2b015f6",
+          "reason": "Both use spin-sensitive probes to interrogate two-dimensional magnetic materials."
+        }
+      ],
+      "earlierDiscovery": false
+    },
+    {
+      "id": "doi:10.1126/sciadv.aek9992",
+      "doi": "10.1126/sciadv.aek9992",
+      "title": "Toward high-resolution hyperpolarized NMR on benchtops",
+      "authors": "Christopher Pötzl, Mehdi Soussi-Therond, Federico Faglia, Elias Huber, Ertan Turhan, Milan Zachrdla, Dennis Kurzbach",
+      "journal": "Science Advances",
+      "publicationDate": "2026-12-11",
+      "dateBasis": "Crossref published",
+      "sourceUrl": "https://doi.org/10.1126/sciadv.aek9992",
+      "evidenceUrl": "https://api.crossref.org/works/10.1126%2Fsciadv.aek9992",
+      "metadataSource": "Crossref",
+      "status": "Published",
+      "aliases": [],
+      "abstractComplete": true,
+      "readingBasis": "Publisher abstract via Crossref",
+      "discoveredVia": [
+        "https://api.crossref.org/journals/2375-2548/works?filter=from-pub-date%3A2026-12-05%2Cuntil-pub-date%3A2026-12-11%2Ctype%3Ajournal-article&rows=1000&cursor=%2A"
+      ],
+      "archiveJournal": "Science Advances",
+      "firstSeenDate": "2026-12-11",
+      "topic": "sense",
+      "summary": "The paper advances high-resolution hyperpolarized NMR for benchtop measurements, targeting enhanced spectral readout without relying on high-field instrumentation. Its emphasis on practical resolution and spin-polarization transfer connects strongly to compact magnetic-resonance sensing approaches.",
+      "whyRelevant": "Editorially selected for a compact magnetic-resonance sensing direction with enhanced spin polarization.",
+      "relatedPapers": [
+        {
+          "id": "sunlab-record-55",
+          "reason": "Both develop resonance-based methods for resolving spin parameters."
+        }
+      ],
+      "earlierDiscovery": false
+    },
+    {
+      "id": "doi:10.1021/acs.inorgchem.6c05130",
+      "doi": "10.1021/acs.inorgchem.6c05130",
+      "title": "Machine Learning-Assisted Colorimetric Sensor Array Based on Microenvironment-Engineered Vanadium-Based MOF Nanozymes for Simultaneous Discrimination of Multiple Heavy Metal Ions",
+      "authors": "Haohan Lei, Erkai Xing, Yuning Chen, Chunmeng Deng, Xiaolei Geng, Qiu Shen, Fang Zhu, Xiangheng Niu, Dali Wei, Yibin Deng, Zhen Zhang",
+      "journal": "Inorganic Chemistry",
+      "publicationDate": "2026-12-09",
+      "dateBasis": "Crossref published-online",
+      "sourceUrl": "https://pubs.acs.org/inocaj/article/doi/10.1021/acs.inorgchem.6c05130/5483626/Machine-Learning-Assisted-Colorimetric-Sensor",
+      "evidenceUrl": "https://api.crossref.org/works/10.1021%2Facs.inorgchem.6c05130",
+      "abstractComplete": true,
+      "readingBasis": "Publisher abstract via Crossref",
+      "metadataSource": "Crossref",
+      "status": "Published",
+      "aliases": [
+        "doi:10.1021/acs.inorgchem.6c05130",
+        "title:machinelearningassistedcolorimetricsensorarraybasedonmicroenvironmentengineeredvanadiumbasedmofnanozymesforsimultaneousdiscriminationofmultipleheavymetalions"
+      ],
+      "discoveredVia": [
+        "https://pubs.acs.org/rss/inocaj/asap.xml",
+        "https://api.crossref.org/journals/0020-1669/works?filter=from-pub-date%3A2026-12-05%2Cuntil-pub-date%3A2026-12-11%2Ctype%3Ajournal-article&rows=1000&cursor=%2A"
+      ],
+      "feedDate": "2026-12-09",
+      "articleType": "",
+      "archiveJournal": "Inorganic Chemistry",
+      "firstSeenDate": "2026-12-10",
+      "topic": "sense",
+      "summary": "This study reports a microenvironment-engineered vanadium-MOF nanozyme array for colorimetric discrimination of multiple heavy-metal ions. The framework design and array-level recognition strategy provide a materials-focused example of chemically selective sensing rather than a generic adsorption study.",
+      "whyRelevant": "Editorially selected for chemically selective sensing enabled by deliberate MOF microenvironment engineering.",
+      "relatedPapers": [
+        {
+          "id": "sunlab-record-8",
+          "reason": "Both use framework chemistry to create selective chemical sensing functions."
+        }
+      ],
+      "earlierDiscovery": false
+    },
+    {
+      "id": "arxiv:2612.14352",
+      "arxivId": "2612.14352",
+      "doi": "",
+      "title": "Extended Ligand $π$-Conjugation Enables Strong Interlayer Electronic Coupling in Two-Dimensional Metal-Organic Frameworks",
+      "authors": "Yunlong Fan, Haoyang Zhang, Zhenghan Zhang, Jinkun Guo, Haolin Zhong, Yingchao Wang, Tianyang Chen, Ze-Fan Yao, Lei Sun, Jian Li, Jin-Hu Dou",
+      "journal": "arXiv",
+      "publicationDate": "2026-12-09",
+      "dateBasis": "arXiv initial submission (UTC)",
+      "sourceUrl": "https://arxiv.org/abs/2612.14352",
+      "evidenceUrl": "https://arxiv.org/abs/2612.14352",
+      "abstractComplete": true,
+      "readingBasis": "arXiv abstract",
+      "metadataSource": "arXiv API",
+      "status": "Preprint",
+      "aliases": [
+        "arxiv:2612.14352",
+        "title:extendedligandconjugationenablesstronginterlayerelectroniccouplingintwodimensionalmetalorganicframeworks",
+        "title:extendedligandpiconjugationenablesstronginterlayerelectroniccouplingintwodimensionalmetalorganicframeworks"
+      ],
+      "discoveredVia": [
+        "https://rss.arxiv.org/rss/cond-mat.mtrl-sci",
+        "https://export.arxiv.org/api/query?search_query=%28cat%3Aquant-ph+OR+cat%3Acond-mat.mtrl-sci+OR+cat%3Acond-mat.mes-hall+OR+cat%3Acond-mat.str-el%29+AND+submittedDate%3A%5B202612050000+TO+202612112359%5D&sortBy=submittedDate&sortOrder=descending&start=0&max_results=200"
+      ],
+      "announceType": "new",
+      "submissionTimestamp": "2026-12-09T05:11:59Z",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "journalReference": "",
+      "firstSeenDate": "2026-12-11",
+      "topic": "matter",
+      "summary": "The authors examine how extended ligand pi conjugation strengthens interlayer electronic coupling in two-dimensional metal-organic frameworks. The structure-property focus is directly relevant to controlling charge communication and electronic anisotropy in layered framework solids.",
+      "whyRelevant": "Editorially selected for a clear molecular-design lever on electronic coupling in 2D MOFs.",
+      "relatedPapers": [
+        {
+          "id": "sunlab-record-13",
+          "reason": "Both link ligand and stacking design to electronic behavior in conducting MOFs."
+        }
+      ],
+      "earlierDiscovery": false
+    },
+    {
+      "id": "arxiv:2612.08795",
+      "arxivId": "2612.08795",
+      "doi": "",
+      "title": "Unveiling the Semiconducting Nature in [Fe,Co,Ni,Cu]-Triphenylenehexathiol Metal-Organic Frameworks",
+      "authors": "Marco Ballabio, Ilias M. Oikonomou, Alejandro Núñez López, Samuel Mañas-Valero, Miroslav Položij, Cristina Navío, Thomas Heine, Eugenio Coronado, Enrique Cánovas",
+      "journal": "arXiv",
+      "publicationDate": "2026-12-05",
+      "dateBasis": "arXiv initial submission (UTC)",
+      "sourceUrl": "https://arxiv.org/abs/2612.08795",
+      "evidenceUrl": "https://arxiv.org/abs/2612.08795",
+      "abstractComplete": true,
+      "readingBasis": "arXiv abstract",
+      "metadataSource": "arXiv API",
+      "status": "Preprint",
+      "aliases": [
+        "arxiv:2612.08795",
+        "title:unveilingthesemiconductingnatureinfeconicutriphenylenehexathiolmetalorganicframeworks"
+      ],
+      "discoveredVia": [
+        "https://export.arxiv.org/api/query?search_query=%28cat%3Aquant-ph+OR+cat%3Acond-mat.mtrl-sci+OR+cat%3Acond-mat.mes-hall+OR+cat%3Acond-mat.str-el%29+AND+submittedDate%3A%5B202612050000+TO+202612112359%5D&sortBy=submittedDate&sortOrder=descending&start=400&max_results=200"
+      ],
+      "announceType": "new",
+      "submissionTimestamp": "2026-12-05T11:25:21Z",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "journalReference": "",
+      "firstSeenDate": "2026-12-09",
+      "topic": "matter",
+      "summary": "This work investigates the semiconducting character of triphenylenehexathiol metal-organic frameworks containing several transition metals. The comparative electronic analysis is useful for mapping how metal identity influences conductive two-dimensional framework behavior and device-relevant transport regimes.",
+      "whyRelevant": "Editorially selected for comparative electronic-structure insight in conductive metal-organic frameworks.",
+      "relatedPapers": [
+        {
+          "id": "sunlab-record-52",
+          "reason": "Both examine electronic transport signatures in metal-organic frameworks built from related ligand families."
+        }
+      ],
+      "earlierDiscovery": false
+    },
+    {
+      "id": "doi:10.1021/acs.jpclett.6c02581",
+      "doi": "10.1021/acs.jpclett.6c02581",
+      "title": "Bridging Electrochemical Doping and Mixed Conduction in Halide Perovskites",
+      "authors": "Yongjin Kim, Keehoon Kang",
+      "journal": "The Journal of Physical Chemistry Letters",
+      "publicationDate": "2026-12-09",
+      "dateBasis": "Crossref published-online",
+      "sourceUrl": "https://pubs.acs.org/jpclcd/article/doi/10.1021/acs.jpclett.6c02581/5483808/Bridging-Electrochemical-Doping-and-Mixed",
+      "evidenceUrl": "https://api.crossref.org/works/10.1021%2Facs.jpclett.6c02581",
+      "metadataSource": "Crossref",
+      "status": "Published",
+      "aliases": [
+        "doi:10.1021/acs.jpclett.6c02581",
+        "title:bridgingelectrochemicaldopingandmixedconductioninhalideperovskites"
+      ],
+      "abstractComplete": true,
+      "readingBasis": "Publisher abstract via Crossref",
+      "discoveredVia": [
+        "https://pubs.acs.org/rss/jpclcd/asap.xml",
+        "https://api.crossref.org/journals/1948-7185/works?filter=from-pub-date%3A2026-12-05%2Cuntil-pub-date%3A2026-12-11%2Ctype%3Ajournal-article&rows=1000&cursor=%2A"
+      ],
+      "archiveJournal": "The Journal of Physical Chemistry Letters",
+      "firstSeenDate": "2026-12-10",
+      "feedDate": "2026-12-09",
+      "articleType": "",
+      "topic": "matter",
+      "summary": "The paper connects electrochemical doping with mixed conduction in halide perovskites, relating charge injection to coupled electronic and ionic transport. It offers transferable materials-physics context for interpreting conductivity changes where mobile ions and electronic states are intertwined.",
+      "whyRelevant": "Editorially selected for a mechanistic mixed-conduction perspective relevant to electronically active molecular solids.",
+      "relatedPapers": [
+        {
+          "id": "sunlab-record-51",
+          "reason": "Both address how doping and charge carriers shape conductivity in porous or molecular solids."
+        }
+      ],
+      "earlierDiscovery": false
+    },
+    {
+      "id": "doi:10.1126/sciadv.aek9997",
+      "doi": "10.1126/sciadv.aek9997",
+      "title": "Cyclodextrin-scaffolded covalent organic framework membranes for efficient desalination",
+      "authors": "Xiaocui Wei, Yanan Liu, Shen Li, Fu Zhao, Tingyuan Wang, Fenglong Dai, Chunjia Wang, Chunyang Fan, Yuhan Wang, Zhongyi Jiang",
+      "journal": "Science Advances",
+      "publicationDate": "2026-12-11",
+      "dateBasis": "Crossref published",
+      "sourceUrl": "https://www.science.org/doi/abs/10.1126/sciadv.aek9997?af=R",
+      "evidenceUrl": "https://api.crossref.org/works/10.1126%2Fsciadv.aek9997",
+      "abstractComplete": true,
+      "readingBasis": "Publisher abstract via Crossref",
+      "metadataSource": "Crossref",
+      "status": "Published",
+      "aliases": [
+        "doi:10.1126/sciadv.aek9997",
+        "title:cyclodextrinscaffoldedcovalentorganicframeworkmembranesforefficientdesalination"
+      ],
+      "discoveredVia": [
+        "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+        "https://api.crossref.org/journals/2375-2548/works?filter=from-pub-date%3A2026-12-05%2Cuntil-pub-date%3A2026-12-11%2Ctype%3Ajournal-article&rows=1000&cursor=%2A"
+      ],
+      "feedDate": "2026-12-09",
+      "articleType": "Research Article",
+      "firstSeenDate": "2026-12-10",
+      "archiveJournal": "Science Advances",
+      "topic": "chem",
+      "summary": "This study builds cyclodextrin-scaffolded covalent organic framework membranes for desalination. The work highlights how molecular scaffold selection and framework membrane construction can be coupled to separation performance, providing a synthetic-design perspective on functional porous networks.",
+      "whyRelevant": "Editorially selected for deliberate COF membrane construction from a chemically defined molecular scaffold.",
+      "relatedPapers": [
+        {
+          "id": "shared-452c85cd1e34",
+          "reason": "Both use covalent organic framework membranes for selective transport."
+        }
+      ],
+      "earlierDiscovery": false
+    },
+    {
+      "id": "doi:10.1021/acs.inorgchem.6c05311",
+      "doi": "10.1021/acs.inorgchem.6c05311",
+      "title": "Ligand-Directed Chirality Transfer in Enantiomeric Cd(II) Metal−Organic Frameworks: Synthesis, Structural Characterization, and Chiral Recognition",
+      "authors": "Vandana Sharma, Sanjay K. Mandal",
+      "journal": "Inorganic Chemistry",
+      "publicationDate": "2026-12-09",
+      "dateBasis": "Crossref published-online",
+      "sourceUrl": "https://pubs.acs.org/inocaj/article/doi/10.1021/acs.inorgchem.6c05311/5483968/Ligand-Directed-Chirality-Transfer-in-Enantiomeric",
+      "evidenceUrl": "https://api.crossref.org/works/10.1021%2Facs.inorgchem.6c05311",
+      "metadataSource": "Crossref",
+      "status": "Published",
+      "aliases": [
+        "doi:10.1021/acs.inorgchem.6c05311",
+        "title:liganddirectedchiralitytransferinenantiomericcdiimetalorganicframeworkssynthesisstructuralcharacterizationandchiralrecognition"
+      ],
+      "abstractComplete": true,
+      "readingBasis": "Publisher abstract via Crossref",
+      "discoveredVia": [
+        "https://pubs.acs.org/rss/inocaj/asap.xml",
+        "https://api.crossref.org/journals/0020-1669/works?filter=from-pub-date%3A2026-12-05%2Cuntil-pub-date%3A2026-12-11%2Ctype%3Ajournal-article&rows=1000&cursor=%2A"
+      ],
+      "archiveJournal": "Inorganic Chemistry",
+      "firstSeenDate": "2026-12-10",
+      "feedDate": "2026-12-09",
+      "articleType": "",
+      "topic": "chem",
+      "summary": "The authors report ligand-directed chirality transfer in enantiomeric cadmium metal-organic frameworks and assess their structural and recognition behavior. It is a focused example of how linker-level stereochemical information can be expressed at the framework scale.",
+      "whyRelevant": "Editorially selected for a direct ligand-to-framework chirality design and recognition study.",
+      "relatedPapers": [
+        {
+          "id": "shared-6adb2b757f23",
+          "reason": "Both concern chirality engineering and recognition in metal-organic frameworks."
+        }
+      ],
+      "earlierDiscovery": false
+    },
+    {
+      "id": "doi:10.1021/acs.inorgchem.6c04555",
+      "doi": "10.1021/acs.inorgchem.6c04555",
+      "title": "Cluster-Deficient Defects Enable Bridged Growth of MOF@COF toward Full-Range Humidity Sensing",
+      "authors": "Xiaoxiao Wang, Zhuo Liu, Yangbo Yuan, Senhao Zhang, Wanqing Zhang, Xin Xin, Chenguang Yang, Huanyu Cheng, Yan Xu",
+      "journal": "Inorganic Chemistry",
+      "publicationDate": "2026-12-08",
+      "dateBasis": "Crossref published-online",
+      "sourceUrl": "https://doi.org/10.1021/acs.inorgchem.6c04555",
+      "evidenceUrl": "https://api.crossref.org/works/10.1021%2Facs.inorgchem.6c04555",
+      "metadataSource": "Crossref",
+      "status": "Published",
+      "aliases": [
+        "doi:10.1021/acs.inorgchem.6c04555",
+        "title:clusterdeficientdefectsenablebridgedgrowthofmofcoftowardfullrangehumiditysensing"
+      ],
+      "abstractComplete": true,
+      "readingBasis": "Publisher abstract via Crossref",
+      "discoveredVia": [
+        "https://api.crossref.org/journals/0020-1669/works?filter=from-pub-date%3A2026-12-05%2Cuntil-pub-date%3A2026-12-11%2Ctype%3Ajournal-article&rows=1000&cursor=%2A"
+      ],
+      "archiveJournal": "Inorganic Chemistry",
+      "firstSeenDate": "2026-12-09",
+      "feedDate": "2026-12-08",
+      "articleType": "",
+      "topic": "chem",
+      "summary": "This paper uses cluster-deficient defects to promote bridged growth of MOF@COF structures for humidity sensing. Its synthetic strategy treats controlled defects as an assembly tool, offering a chemistry-centered route to coupled porous-framework architectures and functional interfaces.",
+      "whyRelevant": "Editorially selected for defect-directed assembly of a hybrid MOF@COF architecture.",
+      "relatedPapers": [
+        {
+          "id": "shared-088c356f5e46",
+          "reason": "Both use defect and growth control to construct framework heterostructures."
+        }
+      ],
+      "earlierDiscovery": false
+    }
+  ],
+  "sources": [
+    {
+      "source": "Nature Physics",
+      "publisher": "Nature",
+      "kind": "official-feed",
+      "url": "https://www.nature.com/nphys.rss",
+      "status": "ok",
+      "records": 8,
+      "oldestRecord": "2026-12-08",
+      "newestRecord": "2026-12-10",
+      "coverage": "rolling feed; not a complete date-range archive"
+    },
+    {
+      "source": "Nature Chemistry",
+      "publisher": "Nature",
+      "kind": "official-feed",
+      "url": "https://www.nature.com/nchem.rss",
+      "status": "ok",
+      "records": 8,
+      "oldestRecord": "2026-11-26",
+      "newestRecord": "2026-12-08",
+      "coverage": "rolling feed; not a complete date-range archive"
+    },
+    {
+      "source": "Nature Materials",
+      "publisher": "Nature",
+      "kind": "official-feed",
+      "url": "https://www.nature.com/nmat.rss",
+      "status": "ok",
+      "records": 8,
+      "oldestRecord": "2026-12-04",
+      "newestRecord": "2026-12-09",
+      "coverage": "rolling feed; not a complete date-range archive"
+    },
+    {
+      "source": "Nature",
+      "publisher": "Nature",
+      "kind": "official-feed",
+      "url": "https://www.nature.com/nature.rss",
+      "status": "ok",
+      "records": 75,
+      "oldestRecord": "2026-12-08",
+      "newestRecord": "2026-12-10",
+      "coverage": "rolling feed; not a complete date-range archive"
+    },
+    {
+      "source": "Nature Communications",
+      "publisher": "Nature",
+      "kind": "official-feed",
+      "url": "https://www.nature.com/ncomms.rss",
+      "status": "ok",
+      "records": 8,
+      "oldestRecord": "2026-12-10",
+      "newestRecord": "2026-12-10",
+      "coverage": "rolling feed; not a complete date-range archive"
+    },
+    {
+      "source": "Nature Nanotechnology",
+      "publisher": "Nature",
+      "kind": "official-feed",
+      "url": "https://www.nature.com/nnano.rss",
+      "status": "ok",
+      "records": 8,
+      "oldestRecord": "2026-12-07",
+      "newestRecord": "2026-12-10",
+      "coverage": "rolling feed; not a complete date-range archive"
+    },
+    {
+      "source": "npj Quantum Information",
+      "publisher": "Nature",
+      "kind": "official-feed",
+      "url": "https://www.nature.com/npjqi.rss",
+      "status": "ok",
+      "records": 8,
+      "oldestRecord": "2026-11-28",
+      "newestRecord": "2026-12-10",
+      "coverage": "rolling feed; not a complete date-range archive"
+    },
+    {
+      "source": "Science",
+      "publisher": "Science",
+      "kind": "official-feed",
+      "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+      "status": "ok",
+      "records": 42,
+      "oldestRecord": "2026-10-29",
+      "newestRecord": "2026-12-10",
+      "coverage": "rolling feed; not a complete date-range archive"
+    },
+    {
+      "source": "Science Advances",
+      "publisher": "Science",
+      "kind": "official-feed",
+      "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+      "status": "ok",
+      "records": 38,
+      "oldestRecord": "2026-12-09",
+      "newestRecord": "2026-12-09",
+      "coverage": "rolling feed; not a complete date-range archive"
+    },
+    {
+      "source": "ACS Central Science",
+      "publisher": "ACS",
+      "kind": "official-feed",
+      "url": "https://pubs.acs.org/rss/acscii/asap.xml",
+      "status": "ok",
+      "records": 2,
+      "oldestRecord": "2026-12-09",
+      "newestRecord": "2026-12-09",
+      "coverage": "rolling feed; not a complete date-range archive"
+    },
+    {
+      "source": "Nano Letters",
+      "publisher": "ACS",
+      "kind": "official-feed",
+      "url": "https://pubs.acs.org/rss/nalefd/asap.xml",
+      "status": "ok",
+      "records": 5,
+      "oldestRecord": "2026-12-08",
+      "newestRecord": "2026-12-10",
+      "coverage": "rolling feed; not a complete date-range archive"
+    },
+    {
+      "source": "Journal of the American Chemical Society",
+      "publisher": "ACS",
+      "kind": "official-feed",
+      "url": "https://pubs.acs.org/rss/jacsat/asap.xml",
+      "status": "ok",
+      "records": 17,
+      "oldestRecord": "2026-12-09",
+      "newestRecord": "2026-12-10",
+      "coverage": "rolling feed; not a complete date-range archive"
+    },
+    {
+      "source": "Journal of Chemical Theory and Computation",
+      "publisher": "ACS",
+      "kind": "official-feed",
+      "url": "https://pubs.acs.org/rss/jctcce/asap.xml",
+      "status": "ok",
+      "records": 6,
+      "oldestRecord": "2026-12-09",
+      "newestRecord": "2026-12-10",
+      "coverage": "rolling feed; not a complete date-range archive"
+    },
+    {
+      "source": "Physical Review Letters",
+      "publisher": "APS",
+      "kind": "official-feed",
+      "url": "https://feeds.aps.org/rss/recent/prl.xml",
+      "status": "ok",
+      "records": 100,
+      "oldestRecord": "2026-12-01",
+      "newestRecord": "2026-12-10",
+      "coverage": "rolling feed; not a complete date-range archive"
+    },
+    {
+      "source": "The Journal of Physical Chemistry Letters",
+      "publisher": "ACS",
+      "kind": "official-feed",
+      "url": "https://pubs.acs.org/rss/jpclcd/asap.xml",
+      "status": "ok",
+      "records": 15,
+      "oldestRecord": "2026-12-08",
+      "newestRecord": "2026-12-10",
+      "coverage": "rolling feed; not a complete date-range archive"
+    },
+    {
+      "source": "Inorganic Chemistry",
+      "publisher": "ACS",
+      "kind": "official-feed",
+      "url": "https://pubs.acs.org/rss/inocaj/asap.xml",
+      "status": "ok",
+      "records": 27,
+      "oldestRecord": "2026-12-09",
+      "newestRecord": "2026-12-10",
+      "coverage": "rolling feed; not a complete date-range archive"
+    },
+    {
+      "source": "Physical Review A",
+      "publisher": "APS",
+      "kind": "official-feed",
+      "url": "https://feeds.aps.org/rss/recent/pra.xml",
+      "status": "ok",
+      "records": 100,
+      "oldestRecord": "2026-11-30",
+      "newestRecord": "2026-12-10",
+      "coverage": "rolling feed; not a complete date-range archive"
+    },
+    {
+      "source": "Physical Review B",
+      "publisher": "APS",
+      "kind": "official-feed",
+      "url": "https://feeds.aps.org/rss/recent/prb.xml",
+      "status": "ok",
+      "records": 100,
+      "oldestRecord": "2026-12-02",
+      "newestRecord": "2026-12-09",
+      "coverage": "rolling feed; not a complete date-range archive"
+    },
+    {
+      "source": "PRX Quantum",
+      "publisher": "APS",
+      "kind": "official-feed",
+      "url": "https://feeds.aps.org/rss/recent/prxquantum.xml",
+      "status": "ok",
+      "records": 100,
+      "oldestRecord": "2026-07-31",
+      "newestRecord": "2026-12-09",
+      "coverage": "rolling feed; not a complete date-range archive"
+    },
+    {
+      "source": "Physical Review X",
+      "publisher": "APS",
+      "kind": "official-feed",
+      "url": "https://feeds.aps.org/rss/recent/prx.xml",
+      "status": "ok",
+      "records": 100,
+      "oldestRecord": "2026-08-28",
+      "newestRecord": "2026-12-09",
+      "coverage": "rolling feed; not a complete date-range archive"
+    },
+    {
+      "source": "arXiv quant-ph",
+      "publisher": "arXiv",
+      "kind": "official-feed",
+      "url": "https://rss.arxiv.org/rss/quant-ph",
+      "status": "ok",
+      "records": 157,
+      "oldestRecord": "2026-12-10",
+      "newestRecord": "2026-12-10",
+      "coverage": "rolling feed; not a complete date-range archive"
+    },
+    {
+      "source": "Physical Review Materials",
+      "publisher": "APS",
+      "kind": "official-feed",
+      "url": "https://feeds.aps.org/rss/recent/prmaterials.xml",
+      "status": "ok",
+      "records": 100,
+      "oldestRecord": "2026-10-21",
+      "newestRecord": "2026-12-10",
+      "coverage": "rolling feed; not a complete date-range archive"
+    },
+    {
+      "source": "Physical Review Research",
+      "publisher": "APS",
+      "kind": "official-feed",
+      "url": "https://feeds.aps.org/rss/recent/prresearch.xml",
+      "status": "ok",
+      "records": 100,
+      "oldestRecord": "2026-11-12",
+      "newestRecord": "2026-12-09",
+      "coverage": "rolling feed; not a complete date-range archive"
+    },
+    {
+      "source": "Physical Review Applied",
+      "publisher": "APS",
+      "kind": "official-feed",
+      "url": "https://feeds.aps.org/rss/recent/prapplied.xml",
+      "status": "ok",
+      "records": 100,
+      "oldestRecord": "2026-11-04",
+      "newestRecord": "2026-12-09",
+      "coverage": "rolling feed; not a complete date-range archive"
+    },
+    {
+      "source": "arXiv cond-mat.mes-hall",
+      "publisher": "arXiv",
+      "kind": "official-feed",
+      "url": "https://rss.arxiv.org/rss/cond-mat.mes-hall",
+      "status": "ok",
+      "records": 41,
+      "oldestRecord": "2026-12-10",
+      "newestRecord": "2026-12-10",
+      "coverage": "rolling feed; not a complete date-range archive"
+    },
+    {
+      "source": "arXiv cond-mat.str-el",
+      "publisher": "arXiv",
+      "kind": "official-feed",
+      "url": "https://rss.arxiv.org/rss/cond-mat.str-el",
+      "status": "ok",
+      "records": 33,
+      "oldestRecord": "2026-12-10",
+      "newestRecord": "2026-12-10",
+      "coverage": "rolling feed; not a complete date-range archive"
+    },
+    {
+      "source": "arXiv cond-mat.mtrl-sci",
+      "publisher": "arXiv",
+      "kind": "official-feed",
+      "url": "https://rss.arxiv.org/rss/cond-mat.mtrl-sci",
+      "status": "ok",
+      "records": 64,
+      "oldestRecord": "2026-12-10",
+      "newestRecord": "2026-12-10",
+      "coverage": "rolling feed; not a complete date-range archive"
+    },
+    {
+      "source": "arXiv",
+      "kind": "dated-api",
+      "url": "https://export.arxiv.org/api/query?search_query=%28cat%3Aquant-ph+OR+cat%3Acond-mat.mtrl-sci+OR+cat%3Acond-mat.mes-hall+OR+cat%3Acond-mat.str-el%29+AND+submittedDate%3A%5B202612050000+TO+202612112359%5D&sortBy=submittedDate&sortOrder=descending&start=0&max_results=200",
+      "status": "ok",
+      "records": 200,
+      "total": 570,
+      "start": 0,
+      "requestedFrom": "2026-12-05",
+      "requestedTo": "2026-12-11",
+      "rangeComplete": false
+    },
+    {
+      "source": "arXiv",
+      "kind": "dated-api",
+      "url": "https://export.arxiv.org/api/query?search_query=%28cat%3Aquant-ph+OR+cat%3Acond-mat.mtrl-sci+OR+cat%3Acond-mat.mes-hall+OR+cat%3Acond-mat.str-el%29+AND+submittedDate%3A%5B202612050000+TO+202612112359%5D&sortBy=submittedDate&sortOrder=descending&start=200&max_results=200",
+      "status": "ok",
+      "records": 200,
+      "total": 570,
+      "start": 200,
+      "requestedFrom": "2026-12-05",
+      "requestedTo": "2026-12-11",
+      "rangeComplete": false
+    },
+    {
+      "source": "arXiv",
+      "kind": "dated-api",
+      "url": "https://export.arxiv.org/api/query?search_query=%28cat%3Aquant-ph+OR+cat%3Acond-mat.mtrl-sci+OR+cat%3Acond-mat.mes-hall+OR+cat%3Acond-mat.str-el%29+AND+submittedDate%3A%5B202612050000+TO+202612112359%5D&sortBy=submittedDate&sortOrder=descending&start=400&max_results=200",
+      "status": "ok",
+      "records": 170,
+      "total": 570,
+      "start": 400,
+      "requestedFrom": "2026-12-05",
+      "requestedTo": "2026-12-11",
+      "rangeComplete": true
+    },
+    {
+      "source": "Nature Physics",
+      "publisher": "Nature",
+      "kind": "journal-date-metadata",
+      "provider": "Crossref",
+      "url": "https://api.crossref.org/journals/1745-2473/works?filter=from-pub-date%3A2026-12-05%2Cuntil-pub-date%3A2026-12-11%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
+      "status": "ok",
+      "records": 9,
+      "total": 9,
+      "rangeComplete": true,
+      "requestedFrom": "2026-12-05",
+      "requestedTo": "2026-12-11"
+    },
+    {
+      "source": "Nature",
+      "publisher": "Nature",
+      "kind": "journal-date-metadata",
+      "provider": "Crossref",
+      "url": "https://api.crossref.org/journals/0028-0836/works?filter=from-pub-date%3A2026-12-05%2Cuntil-pub-date%3A2026-12-11%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
+      "status": "ok",
+      "records": 105,
+      "total": 105,
+      "rangeComplete": true,
+      "requestedFrom": "2026-12-05",
+      "requestedTo": "2026-12-11"
+    },
+    {
+      "source": "Nature Materials",
+      "publisher": "Nature",
+      "kind": "journal-date-metadata",
+      "provider": "Crossref",
+      "url": "https://api.crossref.org/journals/1476-1122/works?filter=from-pub-date%3A2026-12-05%2Cuntil-pub-date%3A2026-12-11%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
+      "status": "ok",
+      "records": 6,
+      "total": 6,
+      "rangeComplete": true,
+      "requestedFrom": "2026-12-05",
+      "requestedTo": "2026-12-11"
+    },
+    {
+      "source": "Nature Chemistry",
+      "publisher": "Nature",
+      "kind": "journal-date-metadata",
+      "provider": "Crossref",
+      "url": "https://api.crossref.org/journals/1755-4330/works?filter=from-pub-date%3A2026-12-05%2Cuntil-pub-date%3A2026-12-11%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
+      "status": "ok",
+      "records": 3,
+      "total": 3,
+      "rangeComplete": true,
+      "requestedFrom": "2026-12-05",
+      "requestedTo": "2026-12-11"
+    },
+    {
+      "source": "Nature Communications",
+      "kind": "journal-date-metadata",
+      "provider": "Crossref",
+      "status": "failed",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Nature Nanotechnology",
+      "publisher": "Nature",
+      "kind": "journal-date-metadata",
+      "provider": "Crossref",
+      "url": "https://api.crossref.org/journals/1748-3387/works?filter=from-pub-date%3A2026-12-05%2Cuntil-pub-date%3A2026-12-11%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
+      "status": "ok",
+      "records": 8,
+      "total": 8,
+      "rangeComplete": true,
+      "requestedFrom": "2026-12-05",
+      "requestedTo": "2026-12-11"
+    },
+    {
+      "source": "npj Quantum Information",
+      "publisher": "Nature",
+      "kind": "journal-date-metadata",
+      "provider": "Crossref",
+      "url": "https://api.crossref.org/journals/2056-6387/works?filter=from-pub-date%3A2026-12-05%2Cuntil-pub-date%3A2026-12-11%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
+      "status": "ok",
+      "records": 5,
+      "total": 5,
+      "rangeComplete": true,
+      "requestedFrom": "2026-12-05",
+      "requestedTo": "2026-12-11"
+    },
+    {
+      "source": "Science",
+      "publisher": "Science",
+      "kind": "journal-date-metadata",
+      "provider": "Crossref",
+      "url": "https://api.crossref.org/journals/0036-8075/works?filter=from-pub-date%3A2026-12-05%2Cuntil-pub-date%3A2026-12-11%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
+      "status": "ok",
+      "records": 46,
+      "total": 46,
+      "rangeComplete": true,
+      "requestedFrom": "2026-12-05",
+      "requestedTo": "2026-12-11"
+    },
+    {
+      "source": "Science Advances",
+      "publisher": "Science",
+      "kind": "journal-date-metadata",
+      "provider": "Crossref",
+      "url": "https://api.crossref.org/journals/2375-2548/works?filter=from-pub-date%3A2026-12-05%2Cuntil-pub-date%3A2026-12-11%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
+      "status": "ok",
+      "records": 38,
+      "total": 38,
+      "rangeComplete": true,
+      "requestedFrom": "2026-12-05",
+      "requestedTo": "2026-12-11"
+    },
+    {
+      "source": "ACS Central Science",
+      "publisher": "ACS",
+      "kind": "journal-date-metadata",
+      "provider": "Crossref",
+      "url": "https://api.crossref.org/journals/2374-7943/works?filter=from-pub-date%3A2026-12-05%2Cuntil-pub-date%3A2026-12-11%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
+      "status": "ok",
+      "records": 2,
+      "total": 2,
+      "rangeComplete": true,
+      "requestedFrom": "2026-12-05",
+      "requestedTo": "2026-12-11"
+    },
+    {
+      "source": "Journal of the American Chemical Society",
+      "kind": "journal-date-metadata",
+      "provider": "Crossref",
+      "status": "failed",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "The Journal of Physical Chemistry Letters",
+      "publisher": "ACS",
+      "kind": "journal-date-metadata",
+      "provider": "Crossref",
+      "url": "https://api.crossref.org/journals/1948-7185/works?filter=from-pub-date%3A2026-12-05%2Cuntil-pub-date%3A2026-12-11%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
+      "status": "ok",
+      "records": 33,
+      "total": 33,
+      "rangeComplete": true,
+      "requestedFrom": "2026-12-05",
+      "requestedTo": "2026-12-11"
+    },
+    {
+      "source": "Journal of Chemical Theory and Computation",
+      "publisher": "ACS",
+      "kind": "journal-date-metadata",
+      "provider": "Crossref",
+      "url": "https://api.crossref.org/journals/1549-9618/works?filter=from-pub-date%3A2026-12-05%2Cuntil-pub-date%3A2026-12-11%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
+      "status": "ok",
+      "records": 25,
+      "total": 25,
+      "rangeComplete": true,
+      "requestedFrom": "2026-12-05",
+      "requestedTo": "2026-12-11"
+    },
+    {
+      "source": "Nano Letters",
+      "publisher": "ACS",
+      "kind": "journal-date-metadata",
+      "provider": "Crossref",
+      "url": "https://api.crossref.org/journals/1530-6984/works?filter=from-pub-date%3A2026-12-05%2Cuntil-pub-date%3A2026-12-11%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
+      "status": "ok",
+      "records": 36,
+      "total": 36,
+      "rangeComplete": true,
+      "requestedFrom": "2026-12-05",
+      "requestedTo": "2026-12-11"
+    },
+    {
+      "source": "Inorganic Chemistry",
+      "publisher": "ACS",
+      "kind": "journal-date-metadata",
+      "provider": "Crossref",
+      "url": "https://api.crossref.org/journals/0020-1669/works?filter=from-pub-date%3A2026-12-05%2Cuntil-pub-date%3A2026-12-11%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
+      "status": "ok",
+      "records": 58,
+      "total": 58,
+      "rangeComplete": true,
+      "requestedFrom": "2026-12-05",
+      "requestedTo": "2026-12-11"
+    },
+    {
+      "source": "Physical Review X",
+      "publisher": "APS",
+      "kind": "journal-date-metadata",
+      "provider": "Crossref",
+      "url": "https://api.crossref.org/journals/2160-3308/works?filter=from-pub-date%3A2026-12-05%2Cuntil-pub-date%3A2026-12-11%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
+      "status": "ok",
+      "records": 11,
+      "total": 11,
+      "rangeComplete": true,
+      "requestedFrom": "2026-12-05",
+      "requestedTo": "2026-12-11"
+    },
+    {
+      "source": "Physical Review Letters",
+      "publisher": "APS",
+      "kind": "journal-date-metadata",
+      "provider": "Crossref",
+      "url": "https://api.crossref.org/journals/0031-9007/works?filter=from-pub-date%3A2026-12-05%2Cuntil-pub-date%3A2026-12-11%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
+      "status": "ok",
+      "records": 88,
+      "total": 88,
+      "rangeComplete": true,
+      "requestedFrom": "2026-12-05",
+      "requestedTo": "2026-12-11"
+    },
+    {
+      "source": "Physical Review B",
+      "publisher": "APS",
+      "kind": "journal-date-metadata",
+      "provider": "Crossref",
+      "url": "https://api.crossref.org/journals/2469-9969/works?filter=from-pub-date%3A2026-12-05%2Cuntil-pub-date%3A2026-12-11%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
+      "status": "ok",
+      "records": 186,
+      "total": 186,
+      "rangeComplete": true,
+      "requestedFrom": "2026-12-05",
+      "requestedTo": "2026-12-11"
+    },
+    {
+      "source": "Physical Review A",
+      "publisher": "APS",
+      "kind": "journal-date-metadata",
+      "provider": "Crossref",
+      "url": "https://api.crossref.org/journals/2469-9934/works?filter=from-pub-date%3A2026-12-05%2Cuntil-pub-date%3A2026-12-11%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
+      "status": "ok",
+      "records": 102,
+      "total": 102,
+      "rangeComplete": true,
+      "requestedFrom": "2026-12-05",
+      "requestedTo": "2026-12-11"
+    },
+    {
+      "source": "PRX Quantum",
+      "publisher": "APS",
+      "kind": "journal-date-metadata",
+      "provider": "Crossref",
+      "url": "https://api.crossref.org/journals/2691-3399/works?filter=from-pub-date%3A2026-12-05%2Cuntil-pub-date%3A2026-12-11%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
+      "status": "ok",
+      "records": 6,
+      "total": 6,
+      "rangeComplete": true,
+      "requestedFrom": "2026-12-05",
+      "requestedTo": "2026-12-11"
+    },
+    {
+      "source": "Physical Review Applied",
+      "publisher": "APS",
+      "kind": "journal-date-metadata",
+      "provider": "Crossref",
+      "url": "https://api.crossref.org/journals/2331-7019/works?filter=from-pub-date%3A2026-12-05%2Cuntil-pub-date%3A2026-12-11%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
+      "status": "ok",
+      "records": 35,
+      "total": 35,
+      "rangeComplete": true,
+      "requestedFrom": "2026-12-05",
+      "requestedTo": "2026-12-11"
+    },
+    {
+      "source": "Physical Review Materials",
+      "publisher": "APS",
+      "kind": "journal-date-metadata",
+      "provider": "Crossref",
+      "url": "https://api.crossref.org/journals/2475-9953/works?filter=from-pub-date%3A2026-12-05%2Cuntil-pub-date%3A2026-12-11%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
+      "status": "ok",
+      "records": 12,
+      "total": 12,
+      "rangeComplete": true,
+      "requestedFrom": "2026-12-05",
+      "requestedTo": "2026-12-11"
+    },
+    {
+      "source": "Physical Review Research",
+      "publisher": "APS",
+      "kind": "journal-date-metadata",
+      "provider": "Crossref",
+      "url": "https://api.crossref.org/journals/2643-1564/works?filter=from-pub-date%3A2026-12-05%2Cuntil-pub-date%3A2026-12-11%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
+      "status": "ok",
+      "records": 37,
+      "total": 37,
+      "rangeComplete": true,
+      "requestedFrom": "2026-12-05",
+      "requestedTo": "2026-12-11"
+    }
+  ],
+  "selectionPolicy": "Prefer first discovered in the last 7 calendar days; if a topic has fewer than 3 papers, supplement from days 8–30 to reach 3. Maximum 5 per topic. Never repeat a work."
+}
